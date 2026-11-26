@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./Branding/Banners/SharkyBanner2.0.png" width="100%" alt="CuriShark Banner">
+  <img src="./Branding/Banners/SharkyBanner3.0.png" width="100%" alt="CuriShark Banner">
 </div>
 
 ## Hi there 👋
